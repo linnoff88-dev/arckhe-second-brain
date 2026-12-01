@@ -45,7 +45,7 @@
 **Opçêo A — Uma linha** (cole no Terminal e pressione Enter):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/earlyaidopters/second-brain/main/setup.sh -o setup.sh && bash setup.sh
+curl -fsSL https://raw.githubusercontent.com/earlyaidopters/arckhe-second-brain/main/setup.sh -o setup.sh && bash setup.sh
 ```
 
 **Opçêo B — Clonar o repo:**
@@ -67,7 +67,7 @@ cd second-brain
 **Opçêo A — Uma linha:**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/earlyaidopters/second-brain/main/setup.sh -o setup.sh && bash setup.sh
+curl -fsSL https://raw.githubusercontent.com/earlyaidopters/arckhe-second-brain/main/setup.sh -o setup.sh && bash setup.sh
 ```
 
 **Opçêo B — Clonar o repo:**
@@ -116,7 +116,7 @@ cd second-brain
 **Opçêo A — Uma linha** (cole no PowerShell e pressione Enter):
 
 ```powershell
-Invoke-WebRequest -Uri "https://raw.githubusercontent.com/earlyaidopters/second-brain/main/setup.ps1" -OutFile setup.ps1; powershell -ExecutionPolicy Bypass -File setup.ps1
+Invoke-WebRequest -Uri "https://raw.githubusercontent.com/earlyaidopters/arckhe-second-brain/main/setup.ps1" -OutFile setup.ps1; powershell -ExecutionPolicy Bypass -File setup.ps1
 ```
 
 **Opçêo B — Clonar o repo:**
@@ -240,7 +240,7 @@ Quatro comandos vêm pré-instalados. Mais sêo adicionados conforme você usa o
 Tem anos de PDFs, documentos Word e apresentações guardados em pastas? Nêo converta manualmente.
 
 ```bash
-python3 scripts/process_docs_to_obsidian.py ~/seus-arquivos ~/second-brain/inbox
+python3 scripts/process_docs_to_obsidian.py ~/seus-arquivos ~/arckhe-second-brain/inbox
 ```
 
 **O que acontece:**
@@ -267,7 +267,7 @@ Ele lê seu CLAUDE.md, entende a estrutura do vault e encaminha cada nota para o
 Seu vault é estruturado para que o Claude Code encontre o contexto certo para qualquer tarefa:
 
 ```
-~/second-brain/
+~/arckhe-second-brain/
 ├── CLAUDE.md        ← O cérebro do cérebro. Lido no início de cada sessêo.
 ├── memory.md        ← Log de sessões. Atualizado pelo Claude Code após cada conversa.
 ├── inbox/           ← Zona de entrada. Qualquer coisa nova cai aqui primeiro.
@@ -304,7 +304,7 @@ Seu vault é estruturado para que o Claude Code encontre o contexto certo para q
 ## Estrutura do Repositório
 
 ```
-second-brain/
+arckhe-second-brain/
 ├── setup.sh                              ← Setup macOS/Linux (um comando)
 ├── setup.ps1                             ← Setup Windows (um comando)
 ├── CLAUDE.md                             ← Arquivo de sistema do vault (personalizado pelo /vault-setup)
@@ -354,27 +354,27 @@ curl -fsSL https://claude.ai/install.sh | sh
 **4. Baixar e configurar o vault**
 ```bash
 git clone https://github.com/earlyaidopters/second-brain.git
-mkdir -p ~/second-brain/{inbox,daily,projects,research,archive,.claude/skills/vault-setup,.claude/skills/daily,.claude/skills/tldr,.claude/skills/file-intel,scripts}
-cp second-brain/CLAUDE.md second-brain/memory.md ~/second-brain/
-cp second-brain/skills/vault-setup/SKILL.md ~/second-brain/.claude/skills/vault-setup/
-cp second-brain/skills/daily/SKILL.md ~/second-brain/.claude/skills/daily/
-cp second-brain/skills/tldr/SKILL.md ~/second-brain/.claude/skills/tldr/
-cp second-brain/skills/file-intel/SKILL.md ~/second-brain/.claude/skills/file-intel/
-cp second-brain/scripts/* ~/second-brain/scripts/
-cp second-brain/.env.example ~/second-brain/.env
+mkdir -p ~/arckhe-second-brain/{inbox,daily,projects,research,archive,.claude/skills/vault-setup,.claude/skills/daily,.claude/skills/tldr,.claude/skills/file-intel,scripts}
+cp arckhe-second-brain/CLAUDE.md arckhe-second-brain/memory.md ~/arckhe-second-brain/
+cp arckhe-second-brain/skills/vault-setup/SKILL.md ~/arckhe-second-brain/.claude/skills/vault-setup/
+cp arckhe-second-brain/skills/daily/SKILL.md ~/arckhe-second-brain/.claude/skills/daily/
+cp arckhe-second-brain/skills/tldr/SKILL.md ~/arckhe-second-brain/.claude/skills/tldr/
+cp arckhe-second-brain/skills/file-intel/SKILL.md ~/arckhe-second-brain/.claude/skills/file-intel/
+cp arckhe-second-brain/scripts/* ~/arckhe-second-brain/scripts/
+cp arckhe-second-brain/.env.example ~/arckhe-second-brain/.env
 ```
 
 **5. Adicionar sua chave API Google**
 
-Abra `~/second-brain/.env` em qualquer editor e substitua `your_key_here` pela sua chave de [aistudio.google.com/apikey](https://aistudio.google.com/apikey).
+Abra `~/arckhe-second-brain/.env` em qualquer editor e substitua `your_key_here` pela sua chave de [aistudio.google.com/apikey](https://aistudio.google.com/apikey).
 
 **6. (Opcional) Instalar Obsidian Skills do Kepano**
 ```bash
 git clone --depth=1 https://github.com/kepano/obsidian-skills.git /tmp/obs-skills
 for d in /tmp/obs-skills/skills/*/; do
   name=$(basename "$d")
-  mkdir -p ~/second-brain/.claude/skills/$name
-  cp "$d/SKILL.md" ~/second-brain/.claude/skills/$name/
+  mkdir -p ~/arckhe-second-brain/.claude/skills/$name
+  cp "$d/SKILL.md" ~/arckhe-second-brain/.claude/skills/$name/
 done
 rm -rf /tmp/obs-skills
 ```
@@ -422,33 +422,33 @@ curl -fsSL https://claude.ai/install.sh | sh
 **4. Baixar e configurar o vault**
 ```bash
 git clone https://github.com/earlyaidopters/second-brain.git
-mkdir -p ~/second-brain/{inbox,daily,projects,research,archive,.claude/skills/vault-setup,.claude/skills/daily,.claude/skills/tldr,.claude/skills/file-intel,scripts}
-cp second-brain/CLAUDE.md second-brain/memory.md ~/second-brain/
-cp second-brain/skills/vault-setup/SKILL.md ~/second-brain/.claude/skills/vault-setup/
-cp second-brain/skills/daily/SKILL.md ~/second-brain/.claude/skills/daily/
-cp second-brain/skills/tldr/SKILL.md ~/second-brain/.claude/skills/tldr/
-cp second-brain/skills/file-intel/SKILL.md ~/second-brain/.claude/skills/file-intel/
-cp second-brain/scripts/* ~/second-brain/scripts/
-cp second-brain/.env.example ~/second-brain/.env
+mkdir -p ~/arckhe-second-brain/{inbox,daily,projects,research,archive,.claude/skills/vault-setup,.claude/skills/daily,.claude/skills/tldr,.claude/skills/file-intel,scripts}
+cp arckhe-second-brain/CLAUDE.md arckhe-second-brain/memory.md ~/arckhe-second-brain/
+cp arckhe-second-brain/skills/vault-setup/SKILL.md ~/arckhe-second-brain/.claude/skills/vault-setup/
+cp arckhe-second-brain/skills/daily/SKILL.md ~/arckhe-second-brain/.claude/skills/daily/
+cp arckhe-second-brain/skills/tldr/SKILL.md ~/arckhe-second-brain/.claude/skills/tldr/
+cp arckhe-second-brain/skills/file-intel/SKILL.md ~/arckhe-second-brain/.claude/skills/file-intel/
+cp arckhe-second-brain/scripts/* ~/arckhe-second-brain/scripts/
+cp arckhe-second-brain/.env.example ~/arckhe-second-brain/.env
 ```
 
 **5. Instalar dependências Python**
 ```bash
 python3 -m venv ~/.second-brain-venv
-~/.second-brain-venv/bin/pip install -r second-brain/requirements.txt
+~/.second-brain-venv/bin/pip install -r arckhe-second-brain/requirements.txt
 ```
 
 **6. Adicionar sua chave API Google**
 
-Abra `~/second-brain/.env` em qualquer editor e substitua `your_key_here` pela sua chave de [aistudio.google.com/apikey](https://aistudio.google.com/apikey).
+Abra `~/arckhe-second-brain/.env` em qualquer editor e substitua `your_key_here` pela sua chave de [aistudio.google.com/apikey](https://aistudio.google.com/apikey).
 
 **7. (Opcional) Instalar Obsidian Skills do Kepano**
 ```bash
 git clone --depth=1 https://github.com/kepano/obsidian-skills.git /tmp/obs-skills
 for d in /tmp/obs-skills/skills/*/; do
   name=$(basename "$d")
-  mkdir -p ~/second-brain/.claude/skills/$name
-  cp "$d/SKILL.md" ~/second-brain/.claude/skills/$name/
+  mkdir -p ~/arckhe-second-brain/.claude/skills/$name
+  cp "$d/SKILL.md" ~/arckhe-second-brain/.claude/skills/$name/
 done
 rm -rf /tmp/obs-skills
 ```

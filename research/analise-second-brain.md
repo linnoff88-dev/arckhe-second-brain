@@ -41,7 +41,7 @@ Um "Segundo Cérebro" que conecta **Obsidian** (notas locais em Markdown) com **
 ## Estrutura de pastas do vault
 
 ```
-~/second-brain/
+~/arckhe-second-brain/
 ├── CLAUDE.md        ← O cérebro do cérebro. Lido no início de cada sessêo.
 ├── memory.md        ← Log de sessões. Atualizado pelo Claude Code após cada conversa.
 ├── inbox/           ← Zona de entrada. Qualquer coisa nova cai aqui primeiro.
@@ -128,7 +128,7 @@ Um "Segundo Cérebro" que conecta **Obsidian** (notas locais em Markdown) com **
 ## Estrutura do repositório
 
 ```
-second-brain/
+arckhe-second-brain/
 ├── setup.sh                              ← Setup macOS (one-command)
 ├── setup.ps1                             ← Setup Windows (one-command)
 ├── CLAUDE.md                             ← Arquivo de sistema do vault
