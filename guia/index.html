@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>arckhe-second-brain — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-second-brain/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>arckhe-second-brain</h1><p>Uma IA que já sabe quem você é antes de você digitar uma palavra.</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-second-brain/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-second-brain/guia/">Guia</a></div>
+<div class="wrap">
+<p><a href="capa/capa.png">![arckhe-second-brain — ARCKHÉ AI</a>](https://linnoff88-dev.github.io/arckhe-second-brain/)</p>
+<p><div align="center"></p>
+<p><strong>Uma IA que já sabe quem você é antes de você digitar uma palavra.</strong></p>
+<p>!<a href="https://img.shields.io/badge/macOS-✓-8A2BE2?style=flat-square">macOS</a> !<a href="https://img.shields.io/badge/Windows-✓-8A2BE2?style=flat-square">Windows</a> !<a href="https://img.shields.io/badge/Linux-✓-8A2BE2?style=flat-square">Linux</a> !<a href="https://img.shields.io/badge/custo-grátis-8A2BE2?style=flat-square">Free</a> !<a href="https://img.shields.io/badge/setup-um_comando-8A2BE2?style=flat-square">One command</a></p>
+<p><a href="https://obsidian.md">Obsidian</a> + <a href="https://claude.ai/code">Claude Code</a> · Local · Privado · Um comando</p>
+<pre>
+  Seus arquivos (PDFs, docs, notas)
+          │
+          ▼
+  ┌───────────────────┐
+  │   Obsidian vault  │  ← arquivos .md no seu computador
+  │  inbox/  daily/   │
+  │  projects/  ...   │
+  └────────┬──────────┘
+           │  Claude Code lê esta pasta
+           ▼
+  ┌───────────────────┐
+  │   Claude Code     │  ← conhece seus projetos, voz, contexto
+  │   /vault-setup    │     antes de você digitar uma palavra
+  │   /daily  /tldr   │
+  └───────────────────┘
+           │
+           ▼
+    IA que se acumula.
+    Sessão 1: conhece suas pastas.
+    Sessão 20: sabe mais sobre
+    seu trabalho do que você lembra conscientemente.
+</pre>
+<p>*Se isso te economizou horas, deixe uma ⭐ — ajuda outros a encontrar.*</p>
+<p></div></p>
+<p>---</p>
+<h2>Início Rápido</h2>
+<h3>macOS</h3>
+<p><strong>Opção A — Uma linha</strong> (cole no Terminal e pressione Enter):</p>
+<pre>
+curl -fsSL https://raw.githubusercontent.com/earlyaidopters/arckhe-second-brain/main/setup.sh -o setup.sh &amp;&amp; bash setup.sh
+</pre>
+<p><strong>Opção B — Clonar o repo:</strong></p>
+<p>Abra o <strong>Terminal</strong> (pressione <code>⌘ Space</code>, digite <code>Terminal</code>, Enter) e rode:</p>
+<pre>
+git clone https://github.com/earlyaidopters/second-brain.git
+cd second-brain
+./setup.sh
+</pre>
+<p>> <strong>Não tem git?</strong> Rode <code>xcode-select --install</code> primeiro e tente novamente.</p>
+<p>---</p>
+<h3>Linux</h3>
+<p><strong>Opção A — Uma linha:</strong></p>
+<pre>
+curl -fsSL https://raw.githubusercontent.com/earlyaidopters/arckhe-second-brain/main/setup.sh -o setup.sh &amp;&amp; bash setup.sh
+</pre>
+<p><strong>Opção B — Clonar o repo:</strong></p>
+<pre>
+git clone https://github.com/earlyaidopters/second-brain.git
+cd second-brain
+./setup.sh
+</pre>
+<p>> <strong>Pré-requisitos:</strong> <code>git</code>, <code>python3</code> e <code>pip</code> devem estar instalados. Na maioria das distros já vêm por padrão. Se não:</p>
+<p>> <code>`</code>bash</p>
+<p>> # Ubuntu/Debian</p>
+<p>> sudo apt install git python3 python3-pip python3-venv</p>
+<p>></p>
+<p>> # Fedora</p>
+<p>> sudo dnf install git python3 python3-pip</p>
+<p>></p>
+<p>> # Arch</p>
+<p>> sudo pacman -S git python python-pip</p>
+<p>> <code>`</code></p>
+<p>> <strong>Obsidian no Linux</strong> — o script instala automaticamente via Snap, Flatpak ou AppImage. Se preferir instalar manualmente:</p>
+<p>> <code>`</code>bash</p>
+<p>> # Snap</p>
+<p>> sudo snap install obsidian --classic</p>
+<p>></p>
+<p>> # Flatpak</p>
+<p>> flatpak install flathub md.obsidian.Obsidian</p>
+<p>></p>
+<p>> # AppImage — baixe em https://obsidian.md/download</p>
+<p>> chmod +x Obsidian-*.AppImage && ./Obsidian-*.AppImage</p>
+<p>> <code>`</code></p>
+<p>---</p>
+<h3>Windows</h3>
+<p>> <strong>Primeiro: você tem git?</strong></p>
+<p>> Abra o <strong>PowerShell</strong> (pressione <code>Win</code>, digite <code>powershell</code>, Enter) e rode:</p>
+<p>> <code>`</code>powershell</p>
+<p>> git --version</p>
+<p>> <code>`</code></p>
+<p>> Se aparecer um número de versão, está ok. Senão, instale pelo <a href="https://git-scm.com/download/win">git-scm.com</a> — use todas as opções padrão e reabra o PowerShell.</p>
+<p><strong>Opção A — Uma linha</strong> (cole no PowerShell e pressione Enter):</p>
+<pre>
+Invoke-WebRequest -Uri &quot;https://raw.githubusercontent.com/earlyaidopters/arckhe-second-brain/main/setup.ps1&quot; -OutFile setup.ps1; powershell -ExecutionPolicy Bypass -File setup.ps1
+</pre>
+<p><strong>Opção B — Clonar o repo:</strong></p>
+<pre>
+git clone https://github.com/earlyaidopters/second-brain.git
+cd second-brain
+powershell -ExecutionPolicy Bypass -File setup.ps1
+</pre>
+<p>> <strong>Erro "execução de scripts desabilitada"?</strong> É uma configuração de segurança do Windows. O <code>-ExecutionPolicy Bypass</code> no comando acima ignora isso apenas para este script — não muda nada permanente no seu computador.</p>
+<p>> <strong>Python não encontrado?</strong> Baixe em <a href="https://python.org/downloads">python.org/downloads</a> — na primeira tela do instalador, marque <strong>"Add Python to PATH"</strong> antes de clicar em Install. Depois rode o script de setup novamente.</p>
+<p>---</p>
+<p>O script cuida do resto: instala Obsidian, instala Claude Code, cria seu vault e opcionalmente importa seus arquivos existentes.</p>
+<p>---</p>
+<h2>Por que Isso Existe</h2>
+<p>Você já tentou criar um segundo cérebro antes.</p>
+<p>Talvez Notion. Talvez Apple Notes. Talvez uma pasta de arquivos markdown que você jurou que ia organizar.</p>
+<p>Toda vez, o mesmo resultado: você configurava, usava por uma semana, e depois esquecia completamente que existia.</p>
+<p>O problema nunca foi a ferramenta. <strong>Era que você precisava lembrar de usá-la.</strong></p>
+<p>Isto conecta o <strong>Obsidian</strong> (seu vault local de conhecimento) ao <strong>Claude Code</strong> (seu agente de IA) para que:</p>
+<ul>
+<li>Claude Code <strong>leia suas notas</strong> antes de responder — ele conhece seus projetos, seus clientes, sua voz</li>
+<li>Claude Code <strong>escreva suas notas</strong> depois de trabalhar — seu vault se constrói sozinho a partir das sessões</li>
+<li>Seus arquivos existentes (PDFs, docs, slides) são <strong>sintetizados e importados automaticamente</strong> via Gemini 3 Flash</li>
+<li>Tudo fica <strong>local, privado e seu</strong> — sem lock-in de nuvem, sem assinaturas crescentes</li>
+</ul>
+<p>O resultado: uma IA que sabe quem você é desde o primeiro prompt de cada sessão. Não porque você contou. Porque ela leu seu vault.</p>
+<p>---</p>
+<h2>O que é Instalado</h2>
+<table>
+<tr><th>Ferramenta</th><th>O que é</th><th>Para quê</th></tr>
+<tr><th>**Obsidian**</th><th>App gratuito de notas</th><th>Suas notas vivem como arquivos `.md` no seu computador — sem nuvem, sem assinatura, seus para sempre</th></tr>
+<tr><th>**Claude Code**</th><th>Terminal IA da Anthropic</th><th>Lê e escreve arquivos diretamente no seu vault — sem copiar/colar, sem trocar de aba</th></tr>
+<tr><th>**Pacotes Python**</th><th>Bibliotecas de fundo</th><th>Usadas pelo Gemini 3 Flash para ler e sintetizar seus arquivos existentes (PDFs, docs, slides)</th></tr>
+<tr><th>**Vault skills**</th><th>Slash commands</th><th>`/vault-setup` `/daily` `/tldr` `/file-intel` — ensinam o Claude a trabalhar com seu vault</th></tr>
+<tr><th>**Obsidian Skills** *(opcional)*</th><th>Skills oficiais do [Kepano](https://github.com/kepano) (CEO do Obsidian)</th><th>Permite ao Claude navegar, ler e escrever seu vault nativamente usando a CLI do Obsidian</th></tr>
+</table>
+<p>> <strong>Nada é enviado para servidores.</strong> Seu vault é uma pasta no seu computador. Claude Code lê localmente. A única chamada de rede opcional é o processamento via Gemini — e é totalmente pulável.</p>
+<p>---</p>
+<h2>O que o Script de Setup Faz</h2>
+<pre>
+Passo 1 — Verificar dependências       (Homebrew no Mac / winget no Windows / apt/dnf/pacman no Linux)
+Passo 2 — Instalar Obsidian            (app gratuito de notas local)
+Passo 3 — Instalar Claude Code CLI     (terminal IA da Anthropic)
+Passo 4 — Instalar pacotes Python      (para processamento de arquivos via Gemini)
+Passo 5 — Criar seu vault              (inbox, daily, projects, research, archive + skills)
+Passo 6 — Importar arquivos existentes (opcional — Gemini lê e sintetiza)
+Passo 7 — Obsidian Skills              (opcional — skills oficiais do Kepano, CEO do Obsidian)
+           └─&gt; Abre o Obsidian apontando para seu novo vault
+</pre>
+<p>---</p>
+<h2>Depois do Setup</h2>
+<h3>1. Habilitar a CLI do Obsidian</h3>
+<pre>
+Obsidian → Settings → General → Enable Command Line Interface
+</pre>
+<p>Isso adiciona o comando <code>obsidian</code> ao seu PATH para abrir o vault pelo terminal. (<a href="https://help.obsidian.md/cli">Docs da CLI</a>)</p>
+<h3>2. Abrir o Claude Code no seu vault</h3>
+<pre>
+cd ~/second-brain
+claude
+</pre>
+<h3>3. Rodar seu primeiro comando</h3>
+<pre>
+/vault-setup
+</pre>
+<p>O Claude Code vai te entrevistar sobre seu papel e trabalho, depois gerar um <code>CLAUDE.md</code> personalizado e sugerir slash commands para seu fluxo de trabalho específico. Um empresário recebe pastas diferentes de um desenvolvedor. Um criador de conteúdo recebe comandos diferentes de um consultor.</p>
+<p>---</p>
+<h2>Slash Commands</h2>
+<p>Quatro comandos vêm pré-instalados. Mais são adicionados conforme você usa o sistema.</p>
+<table>
+<tr><th>Comando</th><th>O que faz</th></tr>
+<tr><th>`/vault-setup`</th><th>Te entrevista (papel, projetos, objetivos) e gera estrutura personalizada do vault + CLAUDE.md + slash commands customizados</th></tr>
+<tr><th>`/daily`</th><th>Começa seu dia — lê a nota de hoje ou cria uma, mostra prioridades, pergunta no que você está trabalhando</th></tr>
+<tr><th>`/tldr`</th><th>No final de qualquer sessão, salva um resumo estruturado na pasta certa do vault automaticamente</th></tr>
+<tr><th>`/file-intel`</th><th>Aponte para qualquer pasta — Gemini lê cada arquivo e gera resumos prontos para Obsidian no seu inbox</th></tr>
+</table>
+<p>> <strong>Importante:</strong> Slash commands só ativam quando o Claude Code é aberto de dentro da pasta do vault. Sempre faça <code>cd</code> para o vault antes de rodar <code>claude</code>.</p>
+<p>></p>
+<p>> <code>`</code>bash</p>
+<p>> cd ~/second-brain              # Mac / Linux</p>
+<p>> cd $env:USERPROFILE\second-brain   # Windows</p>
+<p>> claude</p>
+<p>> <code>`</code></p>
+<p>></p>
+<p>> <strong>Quer que funcionem em qualquer lugar?</strong> Dentro do Claude Code, peça:</p>
+<p>> *"Faça esses slash commands globais para funcionarem em qualquer pasta"*</p>
+<p>> O Claude Code vai copiar os skills para <code>~/.claude/skills/</code>.</p>
+<p>---</p>
+<h2>Importando Arquivos Existentes</h2>
+<p>Tem anos de PDFs, documentos Word e apresentações guardados em pastas? Não converta manualmente.</p>
+<pre>
+python3 scripts/process_docs_to_obsidian.py ~/seus-arquivos ~/arckhe-second-brain/inbox
+</pre>
+<p><strong>O que acontece:</strong></p>
+<p>1. Cada arquivo é lido pelo <strong>Gemini 3 Flash</strong> (<code>gemini-3-flash-preview</code>)</p>
+<p>2. O sinal é extraído, o ruído é descartado (boilerplate jurídico, cabeçalhos, enchimento)</p>
+<p>3. Uma nota Markdown limpa e compacta é salva no seu <code>inbox/</code> (300–600 palavras máx.)</p>
+<p>Depois abra o Claude Code e diga: *"Organize tudo no inbox/ nas pastas certas."*</p>
+<p>Ele lê seu CLAUDE.md, entende a estrutura do vault e encaminha cada nota para onde pertence.</p>
+<p><strong>Formatos suportados:</strong> <code>.pdf</code> <code>.docx</code> <code>.pptx</code> <code>.txt</code> <code>.md</code></p>
+<p>> <strong>Tem arquivos Excel, CSV ou JSON também?</strong> Use o script mais abrangente:</p>
+<p>> <code>`</code>bash</p>
+<p>> python3 scripts/process_files_with_gemini.py ~/seus-arquivos</p>
+<p>> <code>`</code></p>
+<p>> Ele processa <code>.xlsx</code> <code>.csv</code> <code>.json</code> <code>.xml</code> <code>.py</code> <code>.js</code> <code>.html</code> e a maioria dos arquivos baseados em texto. Resultados ficam em <code>outputs/file_summaries/</code> com um <code>MASTER_SUMMARY.md</code> resumindo tudo.</p>
+<p>---</p>
+<h2>Como a Memória Funciona</h2>
+<p>Seu vault é estruturado para que o Claude Code encontre o contexto certo para qualquer tarefa:</p>
+<pre>
+~/arckhe-second-brain/
+├── CLAUDE.md        ← O cérebro do cérebro. Lido no início de cada sessão.
+├── memory.md        ← Log de sessões. Atualizado pelo Claude Code após cada conversa.
+├── inbox/           ← Zona de entrada. Qualquer coisa nova cai aqui primeiro.
+├── daily/           ← Notas diárias (YYYY-MM-DD.md). Seu log contínuo.
+├── projects/        ← Projetos ativos. Claude lê o relevante antes de ajudar.
+├── research/        ← Conhecimento sintetizado. Fontes, notas, ideias.
+└── archive/         ← Trabalho concluído. Nunca delete — apenas archive.
+</pre>
+<p><strong>O efeito composto:</strong></p>
+<ul>
+<li>Sessão 1: Claude conhece a estrutura das suas pastas</li>
+<li>Sessão 5: Claude conhece seus projetos, sua voz, suas preferências</li>
+<li>Sessão 20: Claude é seu sistema operacional personalizado — sabe mais sobre sua base de conhecimento do que você lembra conscientemente</li>
+</ul>
+<p>> <strong>Nota:</strong> A atualização da memória <strong>não é automática</strong>. Você precisa rodar <code>/tldr</code> no final de cada sessão para salvar o resumo, e <code>/daily</code> no início do dia para carregar o contexto. Os arquivos não se atualizam sozinhos em background.</p>
+<p>---</p>
+<h2>Requisitos</h2>
+<table>
+<tr><th>Ferramenta</th><th>Plataforma</th><th>Como obter</th></tr>
+<tr><th>Obsidian</th><th>macOS</th><th>`brew install --cask obsidian`</th></tr>
+<tr><th>Obsidian</th><th>Windows</th><th>`winget install Obsidian.Obsidian`</th></tr>
+<tr><th>Obsidian</th><th>Linux</th><th>`snap install obsidian --classic` ou `flatpak install flathub md.obsidian.Obsidian` ou [AppImage](https://obsidian.md/download)</th></tr>
+<tr><th>Claude Code</th><th>macOS / Linux</th><th>`curl -fsSL https://claude.ai/install.sh \</th><th>sh`</th></tr>
+<tr><th>Claude Code</th><th>Windows</th><th>`winget install Anthropic.ClaudeCode`</th></tr>
+<tr><th>Python 3.8+</th><th>Todas</th><th>[python.org](https://python.org)</th></tr>
+<tr><th>Chave API Google</th><th>Todas</th><th>[aistudio.google.com/apikey](https://aistudio.google.com/apikey) — grátis</th></tr>
+<tr><th>Conta Claude</th><th>Todas</th><th>[claude.ai](https://claude.ai) — Pro recomendado para uso intenso</th></tr>
+</table>
+<p>---</p>
+<h2>Estrutura do Repositório</h2>
+<pre>
+second-brain/
+├── setup.sh                              ← Setup macOS/Linux (um comando)
+├── setup.ps1                             ← Setup Windows (um comando)
+├── CLAUDE.md                             ← Arquivo de sistema do vault (personalizado pelo /vault-setup)
+├── memory.md                             ← Memória de sessão (atualizado pelo Claude Code)
+├── requirements.txt                      ← Dependências Python
+├── .env.example                          ← Copie para .env, adicione sua chave API Google
+├── .gitignore                            ← Mantém .env e .venv fora do git
+├── scripts/
+│   ├── process_docs_to_obsidian.py      ← Sintetizador de arquivos via Gemini 3 Flash
+│   └── process_files_with_gemini.py     ← Processador batch Gemini
+├── skills/
+│   ├── vault-setup/SKILL.md             ← Configurador interativo do vault
+│   ├── daily/SKILL.md                   ← Comando de standup diário
+│   ├── tldr/SKILL.md                    ← Comando de resumo de sessão
+│   └── file-intel/SKILL.md              ← Processar qualquer pasta via Gemini
+└── vault-template/
+    ├── inbox/   daily/   projects/
+    ├── research/   archive/
+</pre>
+<p>---</p>
+<h2>Setup Manual</h2>
+<p><details></p>
+<p><summary>Prefere instalar cada peça manualmente? Clique para expandir o passo a passo completo para todas as plataformas.</summary></p>
+<p>---</p>
+<h3>macOS — Passos Manuais</h3>
+<p><strong>1. Instalar Homebrew</strong> (instalador de apps do macOS — pule se já tem)</p>
+<pre>
+/bin/bash -c &quot;$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)&quot;
+</pre>
+<p><strong>2. Instalar Obsidian</strong></p>
+<pre>
+brew install --cask obsidian
+</pre>
+<p><strong>3. Instalar Claude Code</strong></p>
+<pre>
+curl -fsSL https://claude.ai/install.sh | sh
+</pre>
+<p><strong>4. Baixar e configurar o vault</strong></p>
+<pre>
+git clone https://github.com/earlyaidopters/second-brain.git
+mkdir -p ~/arckhe-second-brain/{inbox,daily,projects,research,archive,.claude/skills/vault-setup,.claude/skills/daily,.claude/skills/tldr,.claude/skills/file-intel,scripts}
+cp second-brain/CLAUDE.md second-brain/memory.md ~/arckhe-second-brain/
+cp second-brain/skills/vault-setup/SKILL.md ~/arckhe-second-brain/.claude/skills/vault-setup/
+cp second-brain/skills/daily/SKILL.md ~/arckhe-second-brain/.claude/skills/daily/
+cp second-brain/skills/tldr/SKILL.md ~/arckhe-second-brain/.claude/skills/tldr/
+cp second-brain/skills/file-intel/SKILL.md ~/arckhe-second-brain/.claude/skills/file-intel/
+cp second-brain/scripts/* ~/arckhe-second-brain/scripts/
+cp second-brain/.env.example ~/arckhe-second-brain/.env
+</pre>
+<p><strong>5. Adicionar sua chave API Google</strong></p>
+<p>Abra <code>~/arckhe-second-brain/.env</code> em qualquer editor e substitua <code>your_key_here</code> pela sua chave de <a href="https://aistudio.google.com/apikey">aistudio.google.com/apikey</a>.</p>
+<p><strong>6. (Opcional) Instalar Obsidian Skills do Kepano</strong></p>
+<pre>
+git clone --depth=1 https://github.com/kepano/obsidian-skills.git /tmp/obs-skills
+for d in /tmp/obs-skills/skills/*/; do
+  name=$(basename &quot;$d&quot;)
+  mkdir -p ~/arckhe-second-brain/.claude/skills/$name
+  cp &quot;$d/SKILL.md&quot; ~/arckhe-second-brain/.claude/skills/$name/
+done
+rm -rf /tmp/obs-skills
+</pre>
+<p><strong>7. Abrir Claude Code no vault</strong></p>
+<pre>
+cd ~/second-brain &amp;&amp; claude
+</pre>
+<p>---</p>
+<h3>Linux — Passos Manuais</h3>
+<p><strong>1. Instalar dependências</strong></p>
+<pre>
+# Ubuntu/Debian
+sudo apt update &amp;&amp; sudo apt install -y git python3 python3-pip python3-venv curl
+
+# Fedora
+sudo dnf install -y git python3 python3-pip curl
+
+# Arch
+sudo pacman -S --noconfirm git python python-pip curl
+</pre>
+<p><strong>2. Instalar Obsidian</strong></p>
+<pre>
+# Opção 1: Snap (Ubuntu e derivados)
+sudo snap install obsidian --classic
+
+# Opção 2: Flatpak
+flatpak install flathub md.obsidian.Obsidian
+
+# Opção 3: AppImage
+# Baixe o .AppImage em https://obsidian.md/download
+chmod +x Obsidian-*.AppImage
+./Obsidian-*.AppImage
+</pre>
+<p><strong>3. Instalar Claude Code</strong></p>
+<pre>
+curl -fsSL https://claude.ai/install.sh | sh
+</pre>
+<p><strong>4. Baixar e configurar o vault</strong></p>
+<pre>
+git clone https://github.com/earlyaidopters/second-brain.git
+mkdir -p ~/arckhe-second-brain/{inbox,daily,projects,research,archive,.claude/skills/vault-setup,.claude/skills/daily,.claude/skills/tldr,.claude/skills/file-intel,scripts}
+cp second-brain/CLAUDE.md second-brain/memory.md ~/arckhe-second-brain/
+cp second-brain/skills/vault-setup/SKILL.md ~/arckhe-second-brain/.claude/skills/vault-setup/
+cp second-brain/skills/daily/SKILL.md ~/arckhe-second-brain/.claude/skills/daily/
+cp second-brain/skills/tldr/SKILL.md ~/arckhe-second-brain/.claude/skills/tldr/
+cp second-brain/skills/file-intel/SKILL.md ~/arckhe-second-brain/.claude/skills/file-intel/
+cp second-brain/scripts/* ~/arckhe-second-brain/scripts/
+cp second-brain/.env.example ~/arckhe-second-brain/.env
+</pre>
+<p><strong>5. Instalar dependências Python</strong></p>
+<pre>
+python3 -m venv ~/.second-brain-venv
+~/.second-brain-venv/bin/pip install -r second-brain/requirements.txt
+</pre>
+<p><strong>6. Adicionar sua chave API Google</strong></p>
+<p>Abra <code>~/arckhe-second-brain/.env</code> em qualquer editor e substitua <code>your_key_here</code> pela sua chave de <a href="https://aistudio.google.com/apikey">aistudio.google.com/apikey</a>.</p>
+<p><strong>7. (Opcional) Instalar Obsidian Skills do Kepano</strong></p>
+<pre>
+git clone --depth=1 https://github.com/kepano/obsidian-skills.git /tmp/obs-skills
+for d in /tmp/obs-skills/skills/*/; do
+  name=$(basename &quot;$d&quot;)
+  mkdir -p ~/arckhe-second-brain/.claude/skills/$name
+  cp &quot;$d/SKILL.md&quot; ~/arckhe-second-brain/.claude/skills/$name/
+done
+rm -rf /tmp/obs-skills
+</pre>
+<p><strong>8. Abrir Claude Code no vault</strong></p>
+<pre>
+cd ~/second-brain &amp;&amp; claude
+</pre>
+<p>---</p>
+<h3>Windows — Passos Manuais</h3>
+<p>Abra o <strong>PowerShell</strong> para todos os comandos abaixo.</p>
+<p><strong>1. Instalar Obsidian</strong></p>
+<pre>
+winget install Obsidian.Obsidian
+</pre>
+<p><strong>2. Instalar Claude Code</strong></p>
+<pre>
+winget install Anthropic.ClaudeCode
+</pre>
+<p>Feche e reabra o PowerShell após este passo.</p>
+<p><strong>3. Instalar Python</strong> (se não tem)</p>
+<p>Baixe de <a href="https://python.org/downloads">python.org/downloads</a>. Na primeira tela do instalador, marque <strong>"Add Python to PATH"</strong> antes de clicar em Install.</p>
+<p><strong>4. Baixar e configurar o vault</strong></p>
+<pre>
+git clone https://github.com/earlyaidopters/second-brain.git
+$vault = &quot;$env:USERPROFILE\second-brain&quot;
+New-Item -ItemType Directory -Force -Path &quot;$vault\inbox&quot;,&quot;$vault\daily&quot;,&quot;$vault\projects&quot;,&quot;$vault\research&quot;,&quot;$vault\archive&quot;,&quot;$vault\scripts&quot;,&quot;$vault\.claude\skills\vault-setup&quot;,&quot;$vault\.claude\skills\daily&quot;,&quot;$vault\.claude\skills\tldr&quot;,&quot;$vault\.claude\skills\file-intel&quot; | Out-Null
+Copy-Item &quot;second-brain\CLAUDE.md&quot;,&quot;second-brain\memory.md&quot; $vault
+Copy-Item &quot;second-brain\skills\vault-setup\SKILL.md&quot; &quot;$vault\.claude\skills\vault-setup\&quot;
+Copy-Item &quot;second-brain\skills\daily\SKILL.md&quot; &quot;$vault\.claude\skills\daily\&quot;
+Copy-Item &quot;second-brain\skills\tldr\SKILL.md&quot; &quot;$vault\.claude\skills\tldr\&quot;
+Copy-Item &quot;second-brain\skills\file-intel\SKILL.md&quot; &quot;$vault\.claude\skills\file-intel\&quot;
+Copy-Item &quot;second-brain\scripts\*&quot; &quot;$vault\scripts\&quot;
+Copy-Item &quot;second-brain\.env.example&quot; &quot;$vault\.env&quot;
+</pre>
+<p><strong>5. Instalar dependências Python</strong></p>
+<pre>
+pip install -r second-brain\requirements.txt
+</pre>
+<p><strong>6. Adicionar sua chave API Google</strong></p>
+<p>Abra <code>%USERPROFILE%\second-brain\.env</code> no Bloco de Notas e substitua <code>your_key_here</code> pela sua chave de <a href="https://aistudio.google.com/apikey">aistudio.google.com/apikey</a>.</p>
+<p><strong>7. (Opcional) Instalar Obsidian Skills do Kepano</strong></p>
+<pre>
+$tmp = &quot;$env:TEMP\obs-skills&quot;
+git clone --depth=1 https://github.com/kepano/obsidian-skills.git $tmp
+Get-ChildItem &quot;$tmp\skills&quot; -Directory | ForEach-Object {
+    $dest = &quot;$env:USERPROFILE\second-brain\.claude\skills\$($_.Name)&quot;
+    New-Item -ItemType Directory -Force -Path $dest | Out-Null
+    Copy-Item &quot;$($_.FullName)\SKILL.md&quot; &quot;$dest\&quot; -Force
+}
+Remove-Item $tmp -Recurse -Force
+</pre>
+<p><strong>8. Abrir Claude Code no vault</strong></p>
+<pre>
+cd &quot;$env:USERPROFILE\second-brain&quot;
+claude
+</pre>
+<p></details></p>
+<p>---</p>
+<h2>Perguntas Frequentes</h2>
+<p><strong>Meus dados são privados?</strong></p>
+<p>Sim. O Obsidian armazena tudo como arquivos markdown locais no seu computador. Nada é enviado para nenhum servidor. O Claude Code processa seus arquivos localmente na pasta onde você o abre. A única vez que algo sai da sua máquina é quando você chama a API do Gemini para processar arquivos existentes — e isso é opcional.</p>
+<p><strong>Preciso de uma conta Claude paga?</strong></p>
+<p>O tier gratuito funciona para uso leve. Para uso diário com sessões longas, o Claude Pro (US$ 20/mês) oferece substancialmente mais uso do que custos equivalentes de API em outras ferramentas.</p>
+<p><strong>E se eu já tiver um vault do Obsidian?</strong></p>
+<p>O script de setup pergunta onde fica seu vault. Aponte para o vault existente — ele vai copiar o template do CLAUDE.md, skills e scripts sem tocar nas suas notas existentes.</p>
+<p><strong>Posso usar sem o processamento de arquivos?</strong></p>
+<p>Com certeza. A chave API do Gemini e o processamento de arquivos são opcionais. O sistema central (Obsidian + Claude Code + CLAUDE.md + slash commands) funciona sem isso.</p>
+<p><strong>O Obsidian é obrigatório?</strong></p>
+<p>Não. O vault é feito de arquivos Markdown comuns. Você pode usar qualquer editor (VS Code, Typora, Neovim, etc.). O Obsidian agrega valor pelo graph view, plugins da comunidade e CLI integrada, mas não é requisito.</p>
+<p><strong>As notas se atualizam sozinhas?</strong></p>
+<p>Não. Você precisa rodar <code>/daily</code> no início do dia e <code>/tldr</code> no final de cada sessão. Não há automação em background — tudo é acionado manualmente por comando.</p>
+<p>---</p>
+<p><div align="center"></p>
+<p>*Se isso te ajudou a criar seu segundo cérebro, deixe uma ⭐ — ajuda outros a encontrar.*</p>
+<p></div></p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-second-brain">arckhe-second-brain</a></div>
+</body>
+</html>
